@@ -12,7 +12,7 @@ Cross-platform app (Android, iOS, Web) with role-based login for administrators 
 Manage students and groups from one app, with different rights for admins and students.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=d66bfdf8)
 
 `Requirements & UML` → `Flutter UI (admin / student)` → `Firebase Authentication (roles)` → `Cloud Firestore (CRUD)`
 
@@ -43,7 +43,7 @@ Application multiplateforme (Android, iOS, Web) avec connexion par rôle pour ad
 Gérer étudiants et groupes depuis une seule application, avec des droits différents pour admins et étudiants.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=d66bfdf8)
 
 `Requirements & UML` → `Flutter UI (admin / student)` → `Firebase Authentication (roles)` → `Cloud Firestore (CRUD)`
 
