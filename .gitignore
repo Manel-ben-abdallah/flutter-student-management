@@ -1,0 +1,9 @@
+.dart_tool/
+build/
+.flutter-plugins*
+local.properties
+*.iml
+.idea/
+*.asv
+*.wav
+*.m4a
